@@ -1,6 +1,6 @@
 Step 1: Visit the website at https://dev.ucprc.ucdavis.edu:9000/
 Make sure to use https:// 
-
+![](file:///C:/Users/david%20smith/Pictures/register1.png)
 Step 2: Click register
 
 step 4: Fill in the required fields 
