@@ -11,3 +11,4 @@ Step 3: After selecting one you will be rerouted to the next step sheet. The gre
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/Next%20Steps/N2.png)
 
 Step 4: You may also look at the work flow of a project by going to resources and work flows. This will show you all the linkage between the sheets/the next steps.
+![](https://github.com/smithdavedesign/LTS-Public-/blob/master/Next%20Steps/N3.png)
