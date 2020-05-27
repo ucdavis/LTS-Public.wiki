@@ -1,4 +1,4 @@
-The Dashboard is where you can find any and all sheets that pertain to your role. 
+The Dashboard is where you can find all worksheets that your role can access.
 
 # Features
 * You can start a brand new work sheet with the Create New Sheet button.
