@@ -7,7 +7,7 @@ step 3: Fill in the required fields
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/register/Register2.png)
 step 4: For the email field preferably use your ucdavis email OR if you do not have one, use a email that is linked with box. We use Box to authenticate a user (You must have a valid Box account)
 
-step 5: Ask a lab manager or IT to approve your access. 
+step 5: **Ask a lab manager or IT to approve your access. **
 
 step 6: Once approved you can login, click login. When prompted from box use your valid box email that you also submitted on the registration form. Note: You will also be prompted by UCD if you haven't logged and are using a UCD email to log on.
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/register/register3.png)
