@@ -1,6 +1,6 @@
 The Dashboard is where you can find any and all sheets that pertain to your role. 
 
-For example if you are a Operator you will have different options then a lab manager.
+example: _A Operator will have different options/features then a lab manager will_.
 
 # Features
 * You can start a brand new work sheet with the Create New Sheet button.
