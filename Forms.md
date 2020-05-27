@@ -21,4 +21,4 @@ Click PDF to create a clean printable worksheet.
 
 A table with a list of Entries of the Worksheet you clicked on.
 
-![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/4.png)
+![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/6.png)
