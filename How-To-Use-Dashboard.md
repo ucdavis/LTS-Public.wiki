@@ -1,9 +1,8 @@
 The Dashboard is where you can find any and all sheets that pertain to your role. 
 
-- _A Operator will have different options/features then a lab manager will_.
-
 # Features
 * You can start a brand new work sheet with the Create New Sheet button.
+* A operator will have different options/features then a lab manager wil
 * Use the filters to find existing work sheets. You can filter by date, names, keyword, Project Name, or worksheet name.
 * Click the table header to sort the results by that column 
 * Buttons to get data from table (PDF, Excel, CSV, Copy)
