@@ -13,10 +13,12 @@ This link will route you to a new worksheet.
 
 ### PDF
 
+Click PDF to create a clean printable worksheet.
+
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/7.png)
 
-Click PDF to create a clean printable worksheet
-
 ### Entries
+
+A table with a list of Entries of the Worksheet you clicked on.
 
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/4.png)
