@@ -2,8 +2,8 @@ The Dashboard is where you can find all worksheets that your role can access.
 
 # Features
 * You can start a brand new work sheet with the Create New Sheet button.
-* A operator will have different options/features then a lab manager wil
-* Use the filters to find existing work sheets. You can filter by date, names, keyword, Project Name, or worksheet name.
+* A operator will have different options/features then a lab manager will
+* Use the filters to find existing work sheets. You can filter by date, names, keyword, project name, or worksheet name.
 * Click the table header to sort the results by that column 
 * Buttons to get data from table (PDF, Excel, CSV, Copy)
 * The buttons above the table(Waiting On, Coming My Way, Waiting On My Group, and Touched by me) are ways to narrow down existing worksheets that pertain to you or your role.
