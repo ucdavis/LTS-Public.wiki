@@ -6,6 +6,7 @@ For example if you are a Operator you will have different options then a lab man
 * You can start a brand new work sheet with the Create New Sheet button.
 * Use the filters to find existing work sheets. You can filter by date, names, keyword, Project Name, or worksheet name.
 * Click the table header to sort the results by that column 
+* Buttons to get data from table (PDF, Excel, CSV, Copy)
 * The buttons above the table(Waiting On, Coming My Way, Waiting On My Group, and Touched by me) are ways to narrow down existing worksheets that pertain to you or your role.
 
 ### WaitingOnMe
