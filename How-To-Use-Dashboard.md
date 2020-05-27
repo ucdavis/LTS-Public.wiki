@@ -11,7 +11,7 @@ For example if you are a Operator you will have different options then a lab man
 
 ### WaitingOnMe
 
-https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/2.png
+![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/2.png)
 
 As you can see above this filters the table to show worksheets that are waiting on my input, which could be as a worker, reviewer, validation, ect.
 
