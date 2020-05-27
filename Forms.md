@@ -12,11 +12,9 @@ This link will route you to a new worksheet.
 ### PDF
 
 Click PDF to create a clean printable worksheet.
-
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/7.png)
 
 ### Entries
 
 A table with a list of Entries of the Worksheet you clicked on.
-
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/6.png)
