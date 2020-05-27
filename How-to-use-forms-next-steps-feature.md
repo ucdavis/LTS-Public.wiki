@@ -1,6 +1,6 @@
 In some cases you will want/need to go from one form to the next. In this example we will be going from fatigue test factorial sheet to AC Mechanical test log sheet.
 
-Using this feature helps avoid errors, understand the next steps needed/required,point you in the correct direction, and will save you time.
+Using this feature helps avoid errors, understand the next steps needed/required, point you in the correct direction, and will save time.
 
 Step 1: After completing a sheet, you will see a button called next steps pop up, click it.
 
