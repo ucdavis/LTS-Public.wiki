@@ -1,4 +1,7 @@
+The resource drop down in the left navigation bar has the following options...
+
 ### Responsibility 
+Shows responsibility flow for a CT plan.
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/12.png)
 
 
