@@ -10,15 +10,14 @@ The Dashboard is where you can find all worksheets that your role can access.
 
 ### WaitingOnMe
 
+Filters the table to show worksheets that are waiting on my input, which could be as a worker, reviewer, validation, ect.
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/2.png)
-
-As you can see above this filters the table to show worksheets that are waiting on my input, which could be as a worker, reviewer, validation, ect.
 
 ### TouchedByMe
 
+Filters only worksheets that you have participated in.
 ![](https://github.com/smithdavedesign/LTS-Public-/blob/master/DashboardViews/3.png)
 
-As you can see above this filter only shows worksheets that I have participated in
 
 ### Waiting On Group
 
