@@ -5,16 +5,20 @@ Use the arrow keys to navigate up, down, right, and left!
 
 * **Copy and paste from left cell:**
 While in a cell you can click Enter key to copy the cell to your left and paste it into your current cell. After it will automatically go to the next line/row. See example below.
-Before.
-
-After.
-
+![enter](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/1.png)
+![enter2](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/2.png)
 
 * **Copy entire column:**
 Use Ctrl + Enter to copy the entire column to your left and paste it into your current locations column. See example below. 
-
+![copy left col](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/5.png)
+![paste from lelft col](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/6.png)
 
 * **Delete entire column:**
 Use Ctrl + Delete key to delete the entire column in your current location. See example below. 
+![before delete](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/delete.png)
+![after delete](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/delete2.png)
 
 * **Copy paste from excell table:**
+You can copy excel data and paste it directly into the worksheet starting where your cursor is.
+![Excel](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/3.png)
+![excelpaste](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/4.png)
