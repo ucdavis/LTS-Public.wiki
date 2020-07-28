@@ -19,6 +19,11 @@ Use Ctrl + Delete key to delete the entire column in your current location. See 
 ![before delete](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/delete.png)
 ![after delete](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/delete2.png)
 
+* **Delete entire row:**
+Use Ctrl + Backspace key to delete the entire row in your current location. See example below.
+![ctrlbackspace1](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/ctrlbacksapce1.png) 
+![ctrlbackspace2](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/ctrlbackspace2.png)
+
 * **Copy paste from excell table:**
 You can copy excel data and paste it directly into the worksheet where your cursor is. This paste must have a valid matrix to paste into to or it will throw an error. To paste use Ctrl + v or right click and choosing paste in menu.
 ![Excel](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/3.png)
