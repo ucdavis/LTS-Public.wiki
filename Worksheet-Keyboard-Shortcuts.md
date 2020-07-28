@@ -6,7 +6,7 @@ List of hotkeys: Navigational keys, copy from left cell and paste in your cell, 
 Use the arrow keys to navigate up, down, right, and left!
 
 * **Copy and paste from left cell:**
-While in a cell you can click Enter key to copy the cell to your left and paste it into your current cell. After it will automatically go to the next line/row. See example below.
+While in a cell you can click Enter key to copy the cell to your left and paste it into your current cell.  only works when your current cell is empty! After it will automatically go to the next line/row. See example below.
 ![enter](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/1.png)
 ![enter2](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/2.png)
 
