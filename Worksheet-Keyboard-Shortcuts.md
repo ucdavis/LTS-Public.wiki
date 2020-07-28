@@ -20,6 +20,6 @@ Use Ctrl + Delete key to delete the entire column in your current location. See 
 ![after delete](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/delete2.png)
 
 * **Copy paste from excell table:**
-You can copy excel data and paste it directly into the worksheet starting where your cursor is.
+You can copy excel data and paste it directly into the worksheet where your cursor is. This paste must have a valid matrix to paste into to or it will throw an error. To paste use Ctrl + v or right click and choosing paste in menu.
 ![Excel](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/3.png)
 ![excelpaste](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/4.png)
