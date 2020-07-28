@@ -2,9 +2,6 @@ There are several useful keyboard hotkeys that you can use to help you save time
 
 List of hotkeys: Navigational keys, copy from left cell and paste in your cell, copy entire col left and paste into your row, delete entire row, delete entire row, and copy from excel and paste into worksheet.
 
-* **Arrow keys:**
-Use the arrow keys to navigate up, down, right, and left!
-
 * **Copy and paste from left cell:**
 While in a cell you can click Enter key to copy the cell to your left and paste it into your current cell.  only works when your current cell is empty! After it will automatically go to the next line/row. See example below.
 ![enter](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/1.png)
@@ -29,3 +26,6 @@ Use Ctrl + Backspace key to delete the entire row in your current location. See 
 You can copy excel data and paste it directly into the worksheet where your cursor is. This paste must have a valid matrix to paste into to or it will throw an error. To paste use Ctrl + v or right click and choosing paste in menu.
 ![Excel](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/3.png)
 ![excelpaste](https://github.com/ucdavis/LTS-Public/blob/master/keyboard%20shortcuts/4.png)
+
+_* **Arrow keys: Curently disabled**_
+_Use the arrow keys to navigate up, down, right, and left!_
