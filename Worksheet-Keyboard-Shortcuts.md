@@ -1,5 +1,5 @@
 There are several useful keyboard hotkeys that you can use to help you save time and avoid errors.
-List of hotkeys: Navigational keys, copy from left cell and paste in your cell, copy entire col left and paste into your row, delete entire row, copy from excel and paste into worksheet.
+List of hotkeys: Navigational keys, copy from left cell and paste in your cell, copy entire col left and paste into your row, delete entire row, delete entire row, and copy from excel and paste into worksheet.
 
 * **Arrow keys:**
 Use the arrow keys to navigate up, down, right, and left!
