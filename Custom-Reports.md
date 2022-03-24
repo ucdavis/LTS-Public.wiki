@@ -1,0 +1,1 @@
+This topic covers how to create a customized report for a subset of data. The example here is focused on mechanical test logs, but we can use the same approach to run queries on any sheets in the system.
